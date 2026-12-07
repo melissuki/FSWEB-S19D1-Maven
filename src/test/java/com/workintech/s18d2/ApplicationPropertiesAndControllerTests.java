@@ -132,6 +132,7 @@ class ApplicationPropertiesAndControllerTests {
         mockMvc.perform(delete("/fruit/{id}", 1L))
                 .andExpect(status().isOk());
     }
+
 }
 
 
